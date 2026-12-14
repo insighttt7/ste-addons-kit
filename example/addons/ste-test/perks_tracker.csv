@@ -1,0 +1,4 @@
+Block;SubBlock;Name;Tags;Plugin;LocalID;EditorID;Source;After
+Warrior;Archery;Overdraw I (rewrite);;Skyrim.esm;0BABED;Overdraw00;PERK;
+Warrior;Archery;testPerks1;;STETest.esp;00080D;testPerks1;PERK;
+Test Perks;;testPerks2;;STETest.esp;00080E;testPerks2;PERK;

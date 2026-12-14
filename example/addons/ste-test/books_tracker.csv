@@ -1,0 +1,4 @@
+Block;SubBlock;Name;Tags;BaseKeys;BaseEditorIDs;Key;PersistentRefs;After
+Warrior;Archery;Father Of The Niben (rewrite);;Skyrim.esm:01B008;SkillMarksman4;SkillMarksman4;;
+Warrior;Archery;testBooks1;;STETest.esp:00080F;testBooks1;testBooks1;;
+OTHER BOOKS;;testBooks2;;STETest.esp:000810;testBooks2;testBooks2;;

@@ -1,0 +1,4 @@
+Block;Name;Tags;Plugin;LocalID;EditorID;AltCandidates;ContentPlugin;After
+All Ingredients;Abecean Longfin (rewrite);;Skyrim.esm;106E1B;CritterPondFish02Ingredient;;;
+All Ingredients;testIngredients1;;STETest.esp;00080B;testIngredients1;;;
+Test Ingredients;testIngredients2;;STETest.esp;00080C;testIngredients2;;;

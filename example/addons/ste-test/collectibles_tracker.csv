@@ -1,0 +1,4 @@
+Block;Name;Tags;Mode;Required;BaseKeys;BaseEditorIDs;Key;PersistentRefs;After
+Paragons;Amethyst Paragon (rewrite);Dawnguard;ANY;1;Dawnguard.esm:012F97;PortalGemPurpleKey;PortalGemPurpleKey;;
+Test Collectibles;Twin Seals;;ALL;2;STETest.esp:000814~STETest.esp:000815;testSealLeft~testSealRight;testCollectibles1;;
+Test Collectibles;Three Tokens;;COUNT;3;STETest.esp:000816;testToken;testCollectibles2;;testCollectibles1

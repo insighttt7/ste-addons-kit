@@ -1,0 +1,4 @@
+Block;Name;Tags;Plugin;LocalID;EditorID;After
+Animal Allegiance;Raan - Animal (rewrite);;Skyrim.esm;060291;WordRaan;
+Animal Allegiance;testShouts1;;STETest.esp;000807;testShouts1;
+Test Shouts;testShouts2;;STETest.esp;000808;testShouts2;

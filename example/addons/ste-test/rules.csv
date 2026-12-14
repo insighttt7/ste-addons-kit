@@ -1,0 +1,5 @@
+RuleID;TypeFB;PluginFB;EditorIDFB;LocalIDFB;KeyFB;ConditionFB;StageFB;TypeRL;KeyRL;StatusRL;CountRL
+ste_test_done_seals;QUEST;STETest.esp;testQuests1;000801;testQuests1;done;;COLLECTIBLE;testCollectibles1;normal;include
+ste_test_done_tokens;QUEST;STETest.esp;testQuests1;000801;testQuests1;done;;COLLECTIBLE;testCollectibles2;alternative;exclude
+ste_test_failed_seals;QUEST;STETest.esp;testQuests1;000801;testQuests1;failed;;COLLECTIBLE;testCollectibles1;alternative;exclude
+ste_test_failed_tokens;QUEST;STETest.esp;testQuests1;000801;testQuests1;failed;;COLLECTIBLE;testCollectibles2;normal;include

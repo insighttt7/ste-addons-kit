@@ -1,0 +1,4 @@
+Block;SubBlock;Name;Tags;Plugin;LocalID;EditorID;After
+Alteration;;Candlelight (rewrite);;Skyrim.esm;043324;Candlelight;
+Alteration;;testSpells1;;STETest.esp;000805;testSpells1;
+Test Spells;;testSpells2;;STETest.esp;000806;testSpells2;

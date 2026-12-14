@@ -1,0 +1,4 @@
+Block;Name;Tags;Plugin;LocalID;EditorID;After
+All Enchanting Effects;Absorb Health (rewrite);;Skyrim.esm;10FB91;EnchWeaponAbsorbHealthBase;
+All Enchanting Effects;testEnchanting1;;STETest.esp;000809;testEnchanting1;
+Test Enchanting;testEnchanting2;;STETest.esp;00080A;testEnchanting2;

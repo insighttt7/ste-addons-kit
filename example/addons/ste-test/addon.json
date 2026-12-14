@@ -1,0 +1,10 @@
+{
+  "format": "ste-addon/1",
+  "id": "ste-test",
+  "name": "STE Test",
+  "version": "1.0.0",
+  "author": "nsxinsight",
+  "tracker": "2.2.0",
+  "plugin": "STETest.esp",
+  "tag": "Test"
+}
