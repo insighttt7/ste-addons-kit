@@ -1,0 +1,16 @@
+Group;Branch;Key;Name;EditorID;FormID;Role
+Civil War;Imperial;CW02A;The Jagged Crown;CW02A;Skyrim.esm:02D75C;done - Imperial quests and military camps
+Civil War;Stormcloak;CW02B;The Jagged Crown;CW02B;Skyrim.esm:02610B;done - Stormcloak quests and military camps
+Civil War;Imperial;CWSiegeObj_imperial;Battle for Windhelm;CWSiegeObj;Skyrim.esm:096E71;done - Completion of A False Front and Rescue from Fort
+Civil War;Stormcloak;CWSiegeObj_stormcloak;Battle for Solitude;CWSiegeObj;Skyrim.esm:096E71;done - Completion of A False Front and Rescue from Fort
+Dawnguard;Dawnguard;DLC1HunterBaseIntro;A New Order;DLC1HunterBaseIntro;Dawnguard.esm:004E24;done - Dawnguard quests and spells
+Dawnguard;Vampire;DLC1VampireBaseIntro;The Bloodstone Chalice;DLC1VampireBaseIntro;Dawnguard.esm:00594C;done - Vampire quests and spells
+Dawnguard;Main quest;DLC1VQ06;Unseen Visions;DLC1VQ06;Dawnguard.esm:002852;done - Completion of Scroll Scouting
+Dark Brotherhood;Join or destroy;DB02;With Friends Like These...;DB02;Skyrim.esm:01EA51;done or failed - Choice to join or destroy the Brotherhood
+Dark Brotherhood;Destroy;DBDestroy;Destroy the Dark Brotherhood!;DBDestroy;Skyrim.esm:0934FB;done - Destruction of the Brotherhood
+Thirsk;Rieklings;DLC2MH02;The Chief of Thirsk Hall;DLC2MH02;Dragonborn.esm:01A50C;done - Riekling path and related Nord quests
+Thirsk;Nords;DLC2MH01;Retaking Thirsk;DLC2MH01;Dragonborn.esm:01A50B;done - Nord path and related quests
+Bittercup;Power or Fortune;ccKRTSSE001_zQuest;A Dying Wish;ccKRTSSE001_zQuest;cckrtsse001_altar.esl:000D63;stage 40 or stage 50 - Power at 40, Fortune at 50 and Master Transmute at 40
+Bittercup;Fortune;ccKRTSSE001_QuestFortune;Fortunate Son;ccKRTSSE001_QuestFortune;cckrtsse001_altar.esl:000A90;stage 400 or stage 1000 - Master Transmute excluded at 400 and included at 1000
+Bittercup;Power;ccKRTSSE001_QuestPower;The Pit;ccKRTSSE001_QuestPower;cckrtsse001_altar.esl:000A5E;done - Master Transmute excluded
+Blades;Research;FreeformSkyHavenTempleD;Dragon Research;FreeformSkyHavenTempleD;Skyrim.esm:0E6DF1;stage 100 - Completion of Dragon Hunting
