@@ -302,7 +302,8 @@ entry's status or whether it counts. Each row defines one action.
 **Conditions and actions**
 
 `ConditionFB` accepts `done`, `not_done`, `failed` or `stage`. Only quests support
-`failed` and `stage`. For `stage`, enter a number from 0 to 65535 in `StageFB`.
+`failed` and `stage`. For `stage`, enter the exact quest stage number in `StageFB`.
+You can find the available stages in the `AllStages` column of `quests_info.csv`.
 The highest stage reached must match exactly. A rule for stage 40 stops matching
 at 41. Leave `StageFB` empty for the other conditions.
 
