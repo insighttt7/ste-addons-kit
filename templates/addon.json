@@ -1,0 +1,10 @@
+{
+  "format": "ste-addon/1",
+  "id": "northern-shores",
+  "name": "Northern Shores Quests",
+  "version": "1.0.0",
+  "author": "Author A",
+  "tracker": "2.2.0",
+  "plugin": "NorthernShores.esp",
+  "tag": "Northern Shores"
+}
